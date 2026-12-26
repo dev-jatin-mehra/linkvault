@@ -213,4 +213,4 @@ This project is licensed under the MIT License.
 ---
 
 Built with ❤️ using React, Express, and PostgreSQL
-and error handling with Claude
+and Claude
